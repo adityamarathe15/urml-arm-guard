@@ -1,5 +1,8 @@
 # URML-Arm-Guard // UR5e 6-DOF Industrial Digital Twin
 
+![URML-Arm-Guard 6-DOF Digital Twin](demo.png)
+
+
 A real-time **6-DOF collaborative robotic arm safety supervisor** built with Python, FastAPI, and Three.js—implementing **ISO/TS 15066 Speed & Separation Monitoring (SSM)**, **4-link 3D capsule distance checks**, **Yoshikawa manipulability singularity guarding**, and **fail-safe fault injection**.
 
 ## Key Engineering Features
